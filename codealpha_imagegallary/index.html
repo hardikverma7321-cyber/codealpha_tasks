@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+
+    <!-- Google Font (Cursive) -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Image Gallery</h1>
+
+    <!-- Filter Buttons -->
+    <div class="buttons">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('cars')">Cars</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+
+        <img src="images/img1.jpg" class="all" onclick="openImage(0)">
+        <img src="images/img2.jpg" class="nature" onclick="openImage(1)">
+        <img src="images/img3.jpg" class="cars" onclick="openImage(2)">
+        <img src="images/img4.jpg" class="cars" onclick="openImage(3)">
+        <img src="images/img5.jpg" class="nature" onclick="openImage(4)">
+        <img src="images/img6.jpg" class="cars" onclick="openImage(5)">
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="closeImage()">×</span>
+        <span class="prev" onclick="changeImage(-1)">❮</span>
+        <img id="lightbox-img">
+        <span class="next" onclick="changeImage(1)">❯</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

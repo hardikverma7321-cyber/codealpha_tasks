@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: radial-gradient(circle at top, #12343b, #0b1f24);
+}
+
+/* Calculator Body */
+.calculator {
+    width: 340px;
+    padding: 22px;
+    border-radius: 28px;
+
+    background: rgba(20, 35, 40, 0.85);
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        12px 12px 30px rgba(0, 0, 0, 0.6),
+        -6px -6px 18px rgba(255, 255, 255, 0.05);
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 75px;
+    border: none;
+    outline: none;
+    border-radius: 18px;
+
+    font-size: 32px;
+    text-align: right;
+    padding: 18px;
+
+    background: rgba(10, 20, 25, 0.9);
+    color: white;
+
+    box-shadow:
+        inset 4px 4px 10px rgba(0, 0, 0, 0.8),
+        inset -2px -2px 6px rgba(255, 255, 255, 0.05);
+
+    margin-bottom: 20px;
+}
+
+/* Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+/* Buttons */
+button {
+    height: 62px;
+    border: none;
+    border-radius: 18px;
+    font-size: 20px;
+    cursor: pointer;
+
+    background: #2c3f46;
+    color: white;
+
+    box-shadow:
+        6px 6px 14px rgba(0, 0, 0, 0.6),
+        -3px -3px 8px rgba(255, 255, 255, 0.04);
+
+    transition: all 0.2s ease;
+}
+
+/* Hover */
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* Click */
+button:active,
+button.active {
+    transform: scale(0.92);
+
+    box-shadow:
+        inset 3px 3px 8px rgba(0, 0, 0, 0.8),
+        inset -2px -2px 5px rgba(255, 255, 255, 0.05);
+}
+
+/* Operators */
+.operator {
+    background: #f59e0b;
+}
+
+/* Equal */
+.equal {
+    background: #22c55e;
+    grid-column: span 2;
+}
+
+/* Clear */
+.clear {
+    background: #ef4444;
+}
+
+/* Zero */
+.zero {
+    grid-column: span 2;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .calculator {
+        width: 95%;
+    }
+
+    button {
+        height: 55px;
+        font-size: 18px;
+    }
+
+    #display {
+        height: 68px;
+        font-size: 28px;
+    }
+}
